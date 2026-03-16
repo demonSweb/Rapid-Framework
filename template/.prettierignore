@@ -1,0 +1,29 @@
+# 忽略构建产物
+.ci
+build
+coverage
+dist
+es
+lib
+node_modules
+
+# 锁文件
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# 构建生成的压缩文件
+*.min.js
+*.min.css
+
+# 编辑器配置文件
+.vscode/*
+!.vscode/extensions.json # 允许 VS Code 插件推荐配置
+.idea
+.DS_Store
+
+# 文档与静态资源
+*.md
+*.html
+/doc
+src/api/*

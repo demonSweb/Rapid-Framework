@@ -1,0 +1,24 @@
+{
+  "origins": [
+    {
+      "name": "base",
+      "originUrl": "http://192.168.137.1:15432/demo/v2/api-docs?group=2.Magina标准业务服务"
+    },
+    {
+      "name": "file",
+      "originUrl": "http://192.168.137.1:15432/demo/v2/api-docs?group=3.Magina文件存储服务"
+    }
+  ],
+  "transformPath": "./bin/pont-template/transform",
+  "templatePath": "./bin/pont-template/template",
+  "outDir": "./src/api",
+  "mocks": {
+    "enable": false
+  },
+  "spiltApiLock": true,
+  "usingMultipleOrigins": true,
+  "prettierConfig": {
+    "semi": false,
+    "singleQuote": true
+  }
+}

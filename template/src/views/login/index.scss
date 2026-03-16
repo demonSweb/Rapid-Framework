@@ -1,0 +1,163 @@
+.login-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: url('@/assets/images/login/bg.gif') no-repeat;
+  background-size: 100% 100%;
+}
+.login-box {
+  position: absolute;
+  top: 25%;
+  right: 8%;
+
+  // width: 300rem;
+  padding: 20rem 40rem;
+  background: rgb(255 255 255 / 50%);
+  border-radius: 10rem;
+
+  // transform: translate(-50%, -50%);
+  .logo-title {
+    display: inline-block;
+    width: 100%;
+    padding: 10rem 0;
+    margin: 0;
+    font-family: '庞门正道标题体';
+    font-size: 30rem;
+    font-weight: 400;
+    color: #156ffc;
+    text-align: center;
+
+    // text-shadow:
+    //   0 0 5rem white,
+    //   0 0 10rem #156ffc,
+    //   0 0 15rem #156ffc,
+    //   0 0 20rem white;
+    letter-spacing: 5rem;
+  }
+  .logo-dec {
+    display: block;
+    font-size: 14rem;
+    font-weight: 100;
+    color: #7b7a7d;
+    text-align: center;
+  }
+}
+.login-cont {
+  width: 300rem;
+  margin: 20rem auto 0;
+}
+.tips {
+  width: 18rem;
+}
+.codema {
+  float: left;
+  width: 40%;
+  height: 36rem;
+  overflow: hidden;
+  cursor: pointer;
+  background: #ffffff;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+.code-input {
+  float: left;
+  width: 60% !important;
+}
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+:deep(.el-input__wrapper) {
+  background-color: var(--el-fill-color-light);
+  &.is-focus {
+    box-shadow: 0 0 0 1px var(--el-color-primary);
+  }
+}
+.login-btn {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 40rem;
+  white-space: nowrap;
+  .el-button {
+    width: 48%;
+  }
+}
+.codema2 {
+  position: relative;
+  width: 300px;
+  height: 150px;
+  overflow: hidden;
+  border: 1px solid #dddddd;
+  .img1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+  .img2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+.image-slide-div {
+  position: relative;
+  width: 310px;
+  height: 39px;
+  margin-top: 15px;
+  .image-slide-text {
+    text-align: center;
+    background: #eef1f8;
+    border: 1px solid #ebebeb;
+    .image-slide-tips {
+      display: inline-block;
+      height: 36px;
+      font-size: 14px;
+      line-height: 36px;
+      color: #b7bcd1;
+      text-align: center;
+    }
+  }
+  .slide-div {
+    width: 0;
+    height: 38px;
+    margin-top: -38px;
+    .slide-button {
+      width: 50px;
+      height: 38px;
+      cursor: pointer;
+      background: white;
+      border: none;
+      border-color: #ebebeb;
+      border-right: 1px solid;
+      border-bottom: 1px solid;
+      border-left: 1px solid;
+      box-shadow: 0 0 4px #cccccc;
+      &:hover {
+        color: white;
+        background: #3d81ef;
+        border-color: #3d81ef;
+        .default {
+          color: #3d81ef !important;
+        }
+        .success {
+          color: #ffffff !important;
+        }
+        .error {
+          color: #f6b9ba !important;
+        }
+      }
+    }
+  }
+}
+.refresh {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
