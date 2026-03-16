@@ -1,0 +1,22 @@
+.el-main {
+  box-sizing: border-box;
+  padding: 10px 12px;
+
+  overflow: hidden;
+  background-color: var(--el-bg-color-page);
+  // background-color: red;
+  // height: calc(100% - 200rem);
+}
+.el-footer {
+  height: auto;
+  padding: 0;
+}
+.view1 {
+  height: 100%;
+  width: 100%;
+  background: #fff;
+  border-radius: 10rem;
+  overflow: hidden;
+  padding: 10rem;
+  box-sizing: border-box;
+}

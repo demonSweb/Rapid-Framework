@@ -1,0 +1,32 @@
+/* Element Plus 默认字体大小 */
+:root {
+  --el-font-size-base: 14rem;
+}
+
+.el- {
+  font-size: 14rem !important;
+}
+
+/* 确保所有 Element Plus 组件都使用 14rem 字体大小 */
+.el-form-item__label,
+.el-button,
+.el-input,
+.el-select,
+.el-option,
+.el-checkbox,
+.el-radio,
+.el-switch,
+.el-slider,
+.el-time-picker,
+.el-date-picker,
+.el-table,
+.el-pagination,
+.el-dialog,
+.el-form,
+.el-form-item,
+.el-message,
+.el-alert,
+.el-loading,
+.el-notification {
+  font-size: 14rem !important;
+}

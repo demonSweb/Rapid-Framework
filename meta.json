@@ -1,0 +1,27 @@
+{
+  "name": "Rapid Framework 快速开发模板",
+  "description": "基于 Vue 的快速开发框架，内置常用功能（路由、请求、组件等）",
+  "presets": {
+    "default": {
+      "features": ["router", "axios", "element-ui"]
+    }
+  },
+  "features": {
+    "router": {
+      "description": "是否启用 Vue Router（框架已内置，默认开启）",
+      "prompt": "Enable Vue Router?",
+      "default": true
+    },
+    "axios": {
+      "description": "是否启用 Axios 请求封装（框架已内置，默认开启）",
+      "prompt": "Enable Axios request?",
+      "default": true
+    },
+    "element-ui": {
+      "description": "是否启用 Element UI 组件库（框架已内置，默认开启）",
+      "prompt": "Enable Element UI?",
+      "default": true
+    }
+  },
+  "postInstall": "echo 'Rapid Framework 模板安装完成！执行 npm run dev 启动项目'"
+}

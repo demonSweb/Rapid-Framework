@@ -1,0 +1,11 @@
+{
+  "name": "开发工具包",
+  "description": "常用开发工具技能集合",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "api-page-generator",
+      "description": "根据API文件创建新的页面文件（模板固定为src/pages/example/pro-table/index.vue）"
+    }
+  ]
+}

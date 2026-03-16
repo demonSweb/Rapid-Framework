@@ -1,0 +1,78 @@
+{
+  "extends": ["stylelint-config-recommended-scss"],
+  "plugins": ["stylelint-scss"],
+  "ignoreFiles": ["**/*.js", "**/*.jsx", "**/*.tsx", "**/*.ts", "node_modules/**", "dist/**", "coverage/**"],
+  "overrides": [
+    {
+      "files": ["**/*.{vue,scss,css}"],
+      "customSyntax": "postcss-html"
+    }
+  ],
+  "rules": {
+    "color-no-invalid-hex": true,
+    "unit-no-unknown": true,
+    "property-no-unknown": [
+      true,
+      {
+        "ignoreProperties": ["/^\\$/"]
+      }
+    ],
+    "declaration-block-no-duplicate-properties": [
+      true,
+      {
+        "ignore": ["consecutive-duplicates-with-different-values"]
+      }
+    ],
+    "no-descending-specificity": null,
+    "selector-pseudo-class-no-unknown": [
+      true,
+      {
+        "ignorePseudoClasses": ["global", "deep", "slotted", "export"]
+      }
+    ],
+    "selector-pseudo-element-no-unknown": true,
+    "string-no-newline": true,
+    "font-family-no-missing-generic-family-keyword": null,
+    "function-calc-no-unspaced-operator": true,
+    "function-linear-gradient-no-nonstandard-direction": true,
+    "selector-type-no-unknown": [
+      true,
+      {
+        "ignoreTypes": ["page"]
+      }
+    ],
+    "comment-no-empty": true,
+    "no-empty-source": true,
+    "no-invalid-double-slash-comments": true,
+    "no-unknown-animations": true,
+    "scss/at-import-partial-extension": null,
+    "scss/at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": [
+          "function",
+          "if",
+          "for",
+          "each",
+          "while",
+          "mixin",
+          "include",
+          "extend",
+          "return",
+          "content",
+          "at-root",
+          "debug",
+          "warn",
+          "error",
+          "use",
+          "forward"
+        ]
+      }
+    ],
+    "scss/dollar-variable-no-missing-interpolation": true,
+    "scss/no-duplicate-mixins": true,
+    "scss/operator-no-unspaced": true,
+    "scss/percent-placeholder-pattern": null,
+    "scss/at-extend-no-missing-placeholder": true
+  }
+}

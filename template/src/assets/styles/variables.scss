@@ -1,0 +1,229 @@
+/**
+ * 全局主题变量配置
+ */
+@charset "utf-8";
+
+// base color
+$blue: #324157;
+$light-blue: #3a71a8;
+$red: #c03639;
+$pink: #e65d6e;
+$green: #30b08f;
+$tiffany: #4ab7bd;
+$yellow: #fec171;
+$panGreen: #30b08f;
+
+// 默认菜单主题风格
+$base-menu-color: #bfcbd9;
+$base-menu-color-active: #f4f4f5;
+$base-menu-background: #304156;
+$base-logo-title-color: #ffffff;
+
+$base-menu-light-color: rgba(0, 0, 0, 0.7);
+$base-menu-light-background: #ffffff;
+$base-logo-light-title-color: #001529;
+
+$base-sub-menu-background: #1f2d3d;
+$base-sub-menu-hover: #001528;
+
+// sidebar
+$menuText: #bfcbd9;
+$menuActiveText: #0b8279;
+$subMenuActiveText: #f4f4f5; //https://github.com/ElemeFE/element/issues/12951
+
+$menuBg: #304156;
+$menuHover: #263445;
+
+$subMenuBg: #1f2d3d;
+$subMenuHover: #001528;
+
+$sideBarWidth: 210rem;
+$base-sidebar-width: 256rem;
+
+// ======
+
+// 框架默认主题色
+$base-color-default: #0b8279;
+$base-color-primary: #0b8279;
+// 主题色透明
+$base-color-primary-light1: rgba(78, 136, 243, 0.9);
+$base-color-primary-light2: rgba(78, 136, 243, 0.8);
+$base-color-primary-light3: rgba(78, 136, 243, 0.7);
+$base-color-primary-light4: rgba(78, 136, 243, 0.6);
+$base-color-primary-light5: rgba(78, 136, 243, 0.5);
+$base-color-primary-light6: rgba(78, 136, 243, 0.4);
+$base-color-primary-light7: rgba(78, 136, 243, 0.3);
+$base-color-primary-light8: rgba(78, 136, 243, 0.2);
+$base-color-primary-light9: rgba(78, 136, 243, 0.1);
+
+$base-z-index-999: 999;
+$base-z-index-default: 99;
+
+// hover基础样式
+$base-hover-color: #f5f5f5;
+// 中间内容背景
+$base-content-bg-color: #f6f8f9;
+// 标题颜色
+$base-title-color: #fff;
+// 深色背景
+$dark-bg-color: #293246;
+$primary-light-9: #4e88f31a;
+// width
+$base-width: 100%;
+$base-tab-width_active: 70rem;
+$base-select-width-small: 120rem;
+$base-drawer-width: 320rem;
+$base-logo-width: 240rem;
+// 收起宽度
+$base-unfold-width: 0;
+//头部大标题栏高度
+$base-top-title-height: 60rem;
+// 菜单栏宽度
+$base-menu-width: 240rem;
+// 头像宽度
+$base-avatar-widht: 40rem;
+
+// height
+$base-height: 100%;
+// 主题配置底部高度
+$base-drawer-footer-height: 60rem;
+// 二级菜单标题高度
+$sub-menu__title-height: 50rem;
+// logo 高度
+$base-logo-height: 55rem;
+// 头像下拉框高度
+$base-avatar-dropdown-height: 50rem;
+// 头像高度
+$base-avatar-height: 40rem;
+// 底部copyright高度
+$footer-copyright-height: 55rem;
+// 内容最低高度
+$app-main-min-height: calc(100vh - 140rem);
+
+// ============大屏风格面板 可根据不同主题进行调整=============
+
+//大屏左侧遮罩面板宽度
+$screen-left-mask: 500rem;
+//大屏右侧遮罩面板宽度
+$screen-right-mask: 500rem;
+//大屏顶部遮罩面板高度
+$screen-top-mask: 100rem;
+//大屏底部遮罩面板高度
+$screen-bottom-mask: 80rem;
+
+//顶部菜单高度
+$screen-header-height: 60rem;
+//底部内容高度
+$bottom-box-height: 55rem;
+//左侧仪表盘宽度
+$left-box-width: 350rem;
+//右侧仪表盘宽度
+$right-box-width: 350rem;
+
+// ============大屏风格面板=============
+
+// 移动端内容距顶部高度
+$base-main-mobile-top: 110rem;
+// 移动端内容无标签距离顶部高度
+$base-main-mobile-no-tag-top: 60rem;
+// 纵向布局内容呢距顶部距离
+$base-main-vertical-top: 26rem;
+// 内容呢距顶部距离(固定头部,有标签)
+$base-main-fixed-top: 110rem;
+// 内容呢距顶部距离(固定头部， 无标签)
+$base-main-vertical-fixed-notag-top: 60rem;
+// 内容呢距顶部距离(无固定，无标签)
+$base-main-notag-top: 0;
+
+// 边框配置
+$base-border-width-mini: 1rem;
+$base-border-width-small: 3rem;
+$base-border-width-default: 5rem;
+$base-border-width-big: 10rem;
+$base-border-radius: 2rem;
+$base-border-radius-circle: 50%;
+$base-border-none: none;
+
+// 字体大小配置
+$base-font-size-small: 12rem;
+$base-font-size-default: 14rem;
+$base-font-size-big: 16rem;
+$base-font-size-bigger: 18rem;
+$base-font-size-max: 20rem;
+$base-border-color: #dcdfe6;
+
+// icon配置
+$base-icon-width-default: 14rem;
+$base-icon-width-small: 12rem;
+$base-icon-width-big: 16rem;
+$base-icon-width-bigger: 18rem;
+$base-icon-width-max: 22rem;
+$base-icon-width-super-max: 34rem;
+$base-icon-height-super-max: 50rem;
+
+// 字体颜色
+$base-font-color: #606266;
+$base-color-6: #666666;
+$base-color-3: #333333;
+$base-color-blue: $base-color-primary;
+$base-color-green: #91cc75;
+$base-color-white: #fff;
+$base-color-black: #000;
+$base-color-yellow: #fac858;
+$base-color-orange: #ff6700;
+$base-color-red: #ee6666;
+$base-color-gray: rgba(0, 0, 0, 0.65);
+
+// paddiing
+$base-main-padding: 20rem 30rem;
+$base-content-padding: 15rem 20rem;
+$base-padding: 20rem;
+$base-cell-item-padding: 8rem 0;
+$base-padding-20-10: 20rem 10rem;
+$base-padding-10-20: 10rem 20rem;
+$base-padding-5-15: 5rem 15rem;
+$base-padding-10: 10rem;
+
+// margin
+$base-margin-5: 5rem;
+$base-margin-10: 10rem;
+$base-margin-15: 15rem;
+$base-margin-20: 20rem;
+$base-margin-20: 25rem;
+
+//默认阴影
+$base-box-shadow: 0 1rem 4rem rgba(0, 21, 41, 0.08);
+$base-tabs-bar-height: 45rem;
+$base-tag-item-height: 34rem;
+$base-nav-bar-height: 40rem;
+
+//默认动画
+$base-transition:
+  all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1),
+  border 0s,
+  background 0s,
+  color 0s,
+  font-size 0s;
+//默认动画长
+$base-transition-time: 0.3s;
+$base-transition-time-4: 0.4s;
+$base-color: #f45;
+$green-color: #11d86c;
+
+$color-red: red;
+$color-green: green;
+$color-blue: blue;
+
+// ======
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuText: $menuText;
+  menuActiveText: $menuActiveText;
+  subMenuActiveText: $subMenuActiveText;
+  menuBg: $menuBg;
+  menuHover: $menuHover;
+  subMenuBg: $subMenuBg;
+  subMenuHover: $subMenuHover;
+  sideBarWidth: $sideBarWidth;
+}
